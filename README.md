@@ -1,3 +1,5 @@
 # Plus2 Releases
 
-Public release artifacts for the Plus2 Windows Client.
+Public downloads for Plus2, for Mac and Windows.
+
+Get the newest version from the [latest release](https://github.com/awfultie/plus2win-releases/releases/latest).
